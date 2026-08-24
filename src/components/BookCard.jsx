@@ -1,4 +1,4 @@
-import "../cssFiles/bookCard.css";
+import "../styles/Bookcard.css";
 
 function BookCard({ book }) {
   const volumeInfo = book?.volumeInfo;
@@ -8,8 +8,7 @@ function BookCard({ book }) {
   const publishedYear = volumeInfo?.publishedDate?.split("-")[0] || "N/A";
 
   const cover =
-    volumeInfo?.imageLinks?.thumbnail ||
-    volumeInfo?.imageLinks?.smallThumbnail;
+    volumeInfo?.imageLinks?.thumbnail || volumeInfo?.imageLinks?.smallThumbnail;
 
   return (
     <article className="bookCard">
@@ -24,15 +23,11 @@ function BookCard({ book }) {
       </div>
 
       <div className="bookCard__content">
-        <p className="bookCard__year">
-          {publishedYear}
-        </p>
+        <p className="bookCard__year">{publishedYear}</p>
 
         <h2>{title}</h2>
 
-        <p className="bookCard__author">
-          {authors}
-        </p>
+        <p className="bookCard__author">{authors}</p>
 
         <button className="bookCard__button">
           View Details

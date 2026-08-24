@@ -10,7 +10,7 @@
     height: 100%;
     box-sizing: border-box;
     border-radius: 1rem;
-    background: url("../CoverPage/banner1.png");
+    background: url("../assets/banner1.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -57,7 +57,7 @@
         padding: 0.8rem 1rem 0.8rem 2.8rem;
         border-radius: 0.75rem;
         border: 1px solid #27290f;
-        background-color: #F7F8E2;
+        background-color: #f7f8e2;
         box-sizing: border-box;
         outline: none;
       }

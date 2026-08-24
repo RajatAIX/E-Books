@@ -1,5 +1,5 @@
-import "../cssFiles/faq.css";
-import Faqscript from "../jsfiles/FaqScript";
+import "../styles/faq.css";
+import Faqscript from "../Data/FaqScript";
 import { useState, useRef } from "react";
 
 export default function Faq() {
@@ -29,15 +29,10 @@ export default function Faq() {
               className={`faq__content ${isOpen ? "active" : ""}`}
               key={index}
             >
-              <div
-                className="question"
-                onClick={() => handleClick(index)}
-              >
+              <div className="question" onClick={() => handleClick(index)}>
                 <span>{item.question}</span>
 
-                <span className="faq__icon">
-                  {isOpen ? "−" : "+"}
-                </span>
+                <span className="faq__icon">{isOpen ? "−" : "+"}</span>
               </div>
 
               <div
@@ -49,9 +44,7 @@ export default function Faq() {
                     : "0px",
                 }}
               >
-                <div className="answer">
-                  {item.answer}
-                </div>
+                <div className="answer">{item.answer}</div>
               </div>
             </div>
           );

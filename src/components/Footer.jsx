@@ -1,4 +1,4 @@
-import "../cssFiles/footer.css";
+import "../styles/footer.css";
 import SocialMedia from "./SocialMedia";
 import QuickLinks from "./QuickLinks";
 import Support from "./Support";

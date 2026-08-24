@@ -1,6 +1,6 @@
-import "../cssFiles/Banner.css";
+import "../styles/Banner.css";
 import { useRef } from "react";
-import {Search} from 'lucide-react'
+import { Search } from "lucide-react";
 
 function Banner() {
   const searchRef = useRef();

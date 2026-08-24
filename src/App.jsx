@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 
-const Home = lazy(() => import("./JsxFiles/Home"));
-const SingUp = lazy(() => import("./JsxFiles/SignUp"));
-const Login = lazy(() => import("./JsxFiles/Login"));
-const BookView1 = lazy(() => import("./bookviews/BookView1"));
-const BookDetail = lazy(() => import("./JsxFiles/BookDetail"));
-const ShowBooks = lazy(() => import("./JsxFiles/ShowBooks"));
-const FavrateList = lazy(() => import("./JsxFiles/FavrateList"));
+const Home = lazy(() => import("./components/Home"));
+const SingUp = lazy(() => import("./components/SignUp"));
+const Login = lazy(() => import("./components/Login"));
+// const BookView1 = lazy(() => import("./bookviews/BookView1"));
+// const BookDetail = lazy(() => import("./components/BookDetail"));
+// const ShowBooks = lazy(() => import("./components/ShowBooks"));
+// const FavrateList = lazy(() => import("./components/FavrateList"));
 
 function App() {
   return (
@@ -18,10 +18,10 @@ function App() {
           <Route path="/home" element={<Home />} />
           <Route path="/signup" element={<SingUp />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/home/bookdetail/:id" element={<BookDetail />} />
+          {/* <Route path="/home/bookdetail/:id" element={<BookDetail />} />
           <Route path="/home/bookdetail/:id/view" element={<BookView1 />} />
           <Route path="/home/catagory/:name" element={<ShowBooks />} />
-          <Route path="/home/favourite" element={<FavrateList />} />
+          <Route path="/home/favourite" element={<FavrateList />} /> */}
           <Route path="*" element={<h1>no route found</h1>} />
         </Routes>
       </Suspense>

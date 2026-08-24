@@ -1,5 +1,5 @@
 import NavBar from "./NavBar";
-import "../cssFiles/login.css";
+import "../styles/login.css";
 import { Link, useNavigate } from "react-router-dom";
 import { useRef } from "react";
 
@@ -40,18 +40,14 @@ export default function Login() {
       <NavBar />
 
       <div className="loginform">
-
         <div className="loginform__header">
           <h2>Welcome Back</h2>
           <p>Login to continue exploring our E-Book Library.</p>
         </div>
 
         <form onSubmit={handleSubmit}>
-
           <div className="loginform__field">
-            <label htmlFor="email">
-              Email
-            </label>
+            <label htmlFor="email">Email</label>
 
             <input
               type="email"
@@ -64,9 +60,7 @@ export default function Login() {
           </div>
 
           <div className="loginform__field">
-            <label htmlFor="password">
-              Password
-            </label>
+            <label htmlFor="password">Password</label>
 
             <input
               type="password"
@@ -78,24 +72,17 @@ export default function Login() {
             />
           </div>
 
-          <button
-            className="loginform__button"
-            type="submit"
-          >
+          <button className="loginform__button" type="submit">
             Login
           </button>
 
           <div className="loginform__signup">
             <p>Don't have an account?</p>
 
-            <Link
-              to="/signup"
-              className="link"
-            >
+            <Link to="/signup" className="link">
               Sign Up here
             </Link>
           </div>
-
         </form>
       </div>
     </div>

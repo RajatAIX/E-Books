@@ -1,5 +1,5 @@
 import NavBar from "./NavBar";
-import "../cssFiles/signup.css";
+import "../styles/signup.css";
 import { Link } from "react-router-dom";
 import { useRef } from "react";
 
@@ -46,7 +46,6 @@ export default function SingUp() {
 
         <form onSubmit={handleSubmit}>
           <div className="signupform__row">
-
             <div className="signupform__field">
               <label htmlFor="firstName">First name</label>
 
@@ -72,7 +71,6 @@ export default function SingUp() {
                 required
               />
             </div>
-
           </div>
 
           <div className="signupform__field">

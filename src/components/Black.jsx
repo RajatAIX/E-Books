@@ -1,4 +1,4 @@
-import "../cssFiles/social.css";
+import "../styles/social.css";
 
 export default function Black() {
   return (

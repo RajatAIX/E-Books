@@ -1,8 +1,8 @@
-import facebook from "../icons/facebook.png";
-import instagram from "../icons/instagram.png";
-import twitter from "../icons/twitter.png";
-import youtube from "../icons/youtube.png";
-import "../cssFiles/SocialMedia.css";
+import facebook from "../assets/icons/facebook.png";
+import instagram from "../assets/icons/instagram.png";
+import twitter from "../assets/icons/twitter.png";
+import youtube from "../assets/icons/youtube.png";
+import "../styles/SocialMedia.css";
 
 export default function SocialMedia() {
   return (
